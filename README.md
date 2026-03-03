@@ -4,4 +4,4 @@ Customizations For Meril Recruitment
 
 #### License
 
-mit
+mit# meril_recruitment
