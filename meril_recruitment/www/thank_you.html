@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You for Accepting</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4, #fad0c4, #a18cd1, #fbc2eb);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 90%;
+            width: 600px;
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        h1 {
+            color: #6a11cb;
+            font-size: 3rem;
+            margin-bottom: 20px;
+            animation: bounce 2s ease infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        p {
+            color: #555;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .highlight {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+        
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            opacity: 0;
+        }
+        
+        .confetti-1 {
+            background-color: #ff6b6b;
+            top: 10%;
+            left: 30%;
+            animation: confetti-fall 4s ease-in infinite;
+            animation-delay: 0.2s;
+        }
+        
+        .confetti-2 {
+            background-color: #feca57;
+            top: 20%;
+            left: 60%;
+            animation: confetti-fall 3s ease-in infinite;
+            animation-delay: 0.5s;
+        }
+        
+        .confetti-3 {
+            background-color: #1dd1a1;
+            top: 15%;
+            left: 80%;
+            animation: confetti-fall 5s ease-in infinite;
+            animation-delay: 0.8s;
+        }
+        
+        .confetti-4 {
+            background-color: #5f27cd;
+            top: 25%;
+            left: 10%;
+            animation: confetti-fall 4.5s ease-in infinite;
+            animation-delay: 1s;
+        }
+        
+        .confetti-5 {
+            background-color: #54a0ff;
+            top: 5%;
+            left: 50%;
+            animation: confetti-fall 3.5s ease-in infinite;
+            animation-delay: 1.2s;
+        }
+        
+        @keyframes confetti-fall {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        .emoji {
+            font-size: 2.5rem;
+            margin: 20px 0;
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="confetti confetti-1"></div>
+    <div class="confetti confetti-2"></div>
+    <div class="confetti confetti-3"></div>
+    <div class="confetti confetti-4"></div>
+    <div class="confetti confetti-5"></div>
+    
+    <div class="container">
+        <h1>Thank You!</h1>
+        <div class="emoji">🎉</div>
+        <p>We're <span class="highlight">thrilled</span> that you've accepted our job offer!</p>
+        <p>Your application has been successfully processed.</p>
+        <p>Our team will get back to you shortly with the next steps.</p>
+        <p>We're excited to have you join our team!</p>
+        <div class="emoji">✨</div>
+    </div>
+</body>
+</html>

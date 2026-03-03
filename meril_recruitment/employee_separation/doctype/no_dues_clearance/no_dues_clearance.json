@@ -1,0 +1,1511 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:employee_code",
+ "creation": "2024-07-17 08:05:27.457006",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_lqbx",
+  "employee_code",
+  "department",
+  "date_of_joining",
+  "resigned_on",
+  "company_name",
+  "division",
+  "location",
+  "status",
+  "column_break_8zwa",
+  "name_of_employee",
+  "designation",
+  "employee_type",
+  "last_working_date",
+  "number_of_days_served",
+  "reporting_to",
+  "senior_reporting_manager",
+  "personal_email",
+  "resignation_id",
+  "resignation_type",
+  "resignation_lwd",
+  "expenses_and_advances_tab",
+  "any_pending_expenses",
+  "monthly_pending_expenses",
+  "column_break_3pft",
+  "any_pending_advance_settlement",
+  "pending_advance_settlement_amount",
+  "contact_details_tab",
+  "email_id",
+  "pan_card_no",
+  "attach_pan_card",
+  "aadhar_card_no",
+  "address_of_communication",
+  "cell_no",
+  "bank_details_tab",
+  "name_in_the_bank",
+  "bank_name",
+  "account_no",
+  "ifsc_code",
+  "cancelled_chequepass_book",
+  "hand_over_by_employee_tab",
+  "hand_over_things",
+  "if_company_car",
+  "car_number",
+  "upload_rc_book_copy",
+  "hand_over_remarks",
+  "it_section_tab",
+  "pclaptop",
+  "if_damaged_deductions",
+  "recovery_amount_for_it",
+  "asset_form",
+  "create_it_asset_form",
+  "it_asset_form",
+  "remarks",
+  "added_by",
+  "it_section_email_id_tab",
+  "company_email_id",
+  "forwarded_to",
+  "it_remarks",
+  "it_added_by",
+  "erp_tab",
+  "erp_id_disabled",
+  "erp_remarks",
+  "erp_added_by",
+  "safty_incharge_tab",
+  "helmets_received",
+  "recovery_amount_for_safety",
+  "helmet",
+  "helmet_not_provided",
+  "secondary_manager_remarks",
+  "secondary_manager_added_by",
+  "reporting_manager_tab",
+  "manual_relieving",
+  "notice_period_served",
+  "manual_relieving_date",
+  "short_notice_period_to_be_waived_off",
+  "reason_for_notice_period_waved_off",
+  "short_notice_period_to_be_deducted",
+  "reason_for_notice_period_deducted",
+  "reporting_manager_remarks",
+  "keys_for_drawers_cabinets_etc",
+  "reporting_manager_email_id",
+  "forward_to",
+  "r_added_by",
+  "sim_cardphone_tab",
+  "select_simcug",
+  "sim_or_cug_number",
+  "status_simcug",
+  "recovery_amount_for_simcug_if_applicable",
+  "plant_hr_tab",
+  "uniforms_helmet",
+  "recovery_amount_for_hr_plant_if_applicable",
+  "uniform_no_of_pairs",
+  "uniform_not_provided",
+  "plant_hr_remarks",
+  "plant_hr_added_by",
+  "hr_admin_tab",
+  "is_id_card",
+  "id_card",
+  "confirmation_for_all_departments",
+  "clearance_remarks",
+  "hr_and_administration_tab",
+  "salary_remarks_column",
+  "attach_leave_balance",
+  "attendance",
+  "attach_attendance",
+  "print_out_of_report",
+  "incentives",
+  "recovery_amount_for_hr",
+  "locked_pl_based_on_march_2021_basic",
+  "current_leave_balance",
+  "locked_pl_leaves_days",
+  "total_paid_leaves",
+  "salary_remarks",
+  "hr_remarks",
+  "hr_added_by",
+  "forwarded_to_accounts_team",
+  "travel_desk_tab",
+  "section_break_aurb",
+  "flight",
+  "column_break_gcyf",
+  "train",
+  "column_break_qqcp",
+  "bus",
+  "section_break_haui",
+  "any_flight_tickets_booked",
+  "status_of_travel_tickets",
+  "hotel_reservations_made",
+  "status_of_hotel_reservation",
+  "any_deductions",
+  "recovery_amount_for_travel",
+  "visa_application_status",
+  "travel_related_arrangements",
+  "company_car",
+  "datetime",
+  "travel_desk_remarks",
+  "travel_desk_added_by",
+  "finance_and_accounts_tab",
+  "any_loan_against_salary",
+  "pending_loan_amount",
+  "any_advance_paid",
+  "pending_amount",
+  "any_pending_expense_to_be_claimed",
+  "f_and_f_expenses",
+  "iternational_team_deduction",
+  "multi_line",
+  "finance_datetime",
+  "faddedby",
+  "ccad_tab",
+  "f_and_f_statement_sent",
+  "pending_collection",
+  "noc_from_customers",
+  "cc_remarks",
+  "cc_datetime",
+  "cc_added_by",
+  "division_wise_status_tab",
+  "d_reporting_manager",
+  "safety_incharge",
+  "it",
+  "it_email",
+  "erp",
+  "hr_admin",
+  "hr_admin_ff",
+  "relieving_letter_status",
+  "column_break_uaff",
+  "finance_and_accounts",
+  "travel_desk",
+  "credit_control",
+  "hr",
+  "d_access_card",
+  "f_and_f_statement",
+  "experience_letter",
+  "phone_and_sim",
+  "access_card_tab",
+  "a_is_access_card",
+  "a_remarks",
+  "access_added_by",
+  "f_and_f_statement_tab",
+  "kindly_upload_f_and_f_statement",
+  "recovery_applicable",
+  "recovery_amount",
+  "recovery_amount_received",
+  "amount_recovered",
+  "payment_reference_no",
+  "payment_date",
+  "updated_f_and_f_statement",
+  "final_approval",
+  "column_break_lsxj",
+  "ff_amount",
+  "ff_transaction_number",
+  "ff_amount_disbursement",
+  "deductions_recovery_details_section",
+  "it_recovery_amount",
+  "safety_recovery_amount",
+  "simcug_recovery_amount",
+  "hr_plant_recovery_amount",
+  "loan_recovery_amount",
+  "column_break_jtuh",
+  "hr_admin_recovery_amount",
+  "travel_recovery_amount",
+  "advance_recovery_amount",
+  "total_recovery_amount",
+  "additions_reimbursement_details_section",
+  "total_pl_to_be_paid",
+  "total_amount_to_be__paid_from_pl",
+  "incentives_to_be_paid",
+  "pending_expenses",
+  "total_reimbursment_amount",
+  "consolidated_tab",
+  "consolidated_view"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_lqbx",
+   "fieldtype": "Tab Break",
+   "label": "Employee Details"
+  },
+  {
+   "fieldname": "employee_code",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Employee Code",
+   "options": "Employee",
+   "unique": 1
+  },
+  {
+   "fetch_from": "employee_code.department",
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Unit/Department",
+   "options": "Department"
+  },
+  {
+   "fetch_from": "employee_code.date_of_joining",
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "label": "Date Of Joining"
+  },
+  {
+   "fetch_from": "resignation_id.custom_resignation_date",
+   "fieldname": "resigned_on",
+   "fieldtype": "Date",
+   "label": "Resigned On"
+  },
+  {
+   "fetch_from": "employee_code.company",
+   "fieldname": "company_name",
+   "fieldtype": "Link",
+   "label": "Company Name",
+   "options": "Company"
+  },
+  {
+   "fetch_from": "resignation_id.department",
+   "fieldname": "division",
+   "fieldtype": "Link",
+   "label": "Division",
+   "options": "Department"
+  },
+  {
+   "fetch_from": "resignation_id.custom_location",
+   "fieldname": "location",
+   "fieldtype": "Link",
+   "label": "Location",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "column_break_8zwa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_code.employee_name",
+   "fieldname": "name_of_employee",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name of Employee"
+  },
+  {
+   "fetch_from": "employee_code.designation",
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation"
+  },
+  {
+   "fetch_from": "employee_code.employment_type",
+   "fieldname": "employee_type",
+   "fieldtype": "Link",
+   "label": "Employee Type",
+   "options": "Employment Type"
+  },
+  {
+   "fetch_from": "resignation_id.custom_actual_last_working_date",
+   "fieldname": "last_working_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Last working date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "number_of_days_served",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Number of Days Served",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee_code.reports_to",
+   "fieldname": "reporting_to",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Reporting to",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "reporting_to.reports_to",
+   "fieldname": "senior_reporting_manager",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Senior Reporting Manager",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "employee_code.personal_email",
+   "fieldname": "personal_email",
+   "fieldtype": "Data",
+   "label": "Personal Email"
+  },
+  {
+   "fieldname": "expenses_and_advances_tab",
+   "fieldtype": "Tab Break",
+   "label": "Expenses and Advances"
+  },
+  {
+   "fieldname": "any_pending_expenses",
+   "fieldtype": "Select",
+   "label": "Any Pending Expenses?",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "column_break_3pft",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "any_pending_advance_settlement",
+   "fieldtype": "Select",
+   "label": "Any Pending Advance Settlement?",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "contact_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Contact Details"
+  },
+  {
+   "fetch_from": "employee_code.company_email",
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID"
+  },
+  {
+   "fetch_from": "employee_code.pan_number",
+   "fieldname": "pan_card_no",
+   "fieldtype": "Data",
+   "label": "PAN Card No",
+   "length": 10
+  },
+  {
+   "fieldname": "attach_pan_card",
+   "fieldtype": "Attach",
+   "label": "Attach PAN Card"
+  },
+  {
+   "fetch_from": "employee_code.custom_aadhar_number",
+   "fieldname": "aadhar_card_no",
+   "fieldtype": "Data",
+   "label": "Aadhar Card No",
+   "length": 12
+  },
+  {
+   "fieldname": "address_of_communication",
+   "fieldtype": "Small Text",
+   "label": "Address of communication"
+  },
+  {
+   "fieldname": "cell_no",
+   "fieldtype": "Data",
+   "label": "Cell No"
+  },
+  {
+   "fieldname": "bank_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Bank Details"
+  },
+  {
+   "fetch_from": "employee_code.bank_name",
+   "fieldname": "name_in_the_bank",
+   "fieldtype": "Data",
+   "label": "Name in the bank"
+  },
+  {
+   "fetch_from": "employee_code.bank_ac_no",
+   "fieldname": "account_no",
+   "fieldtype": "Data",
+   "label": "Account No"
+  },
+  {
+   "fetch_from": "employee_code.ifsc_code",
+   "fieldname": "ifsc_code",
+   "fieldtype": "Data",
+   "label": "IFSC Code",
+   "length": 11
+  },
+  {
+   "fieldname": "cancelled_chequepass_book",
+   "fieldtype": "Attach",
+   "label": "Cancelled Cheque/Pass Book"
+  },
+  {
+   "fieldname": "hand_over_by_employee_tab",
+   "fieldtype": "Tab Break",
+   "label": "Hand Over by Employee"
+  },
+  {
+   "default": "0",
+   "fieldname": "pclaptop",
+   "fieldtype": "Check",
+   "label": "PC/Laptop Received"
+  },
+  {
+   "fieldname": "asset_form",
+   "fieldtype": "Attach",
+   "label": "Asset Form"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "added_by",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Added By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Employee Exit ERP\")||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "it_section_email_id_tab",
+   "fieldtype": "Tab Break",
+   "label": "IT section (Email ID)"
+  },
+  {
+   "fieldname": "company_email_id",
+   "fieldtype": "Select",
+   "label": "Company Email ID",
+   "options": "Forwarded to\nDeleted\nNot Applicable"
+  },
+  {
+   "depends_on": "eval:doc.company_email_id==\"Forwarded to\"",
+   "fieldname": "forwarded_to",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Forwarded to",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "it_remarks",
+   "fieldtype": "Small Text",
+   "label": "IT Remarks"
+  },
+  {
+   "fieldname": "it_added_by",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "IT Added By",
+   "options": "User"
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Employee Exit ERP\")||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "erp_tab",
+   "fieldtype": "Tab Break",
+   "label": "ERP"
+  },
+  {
+   "default": "0",
+   "fieldname": "erp_id_disabled",
+   "fieldtype": "Check",
+   "label": "ERP Id Disabled"
+  },
+  {
+   "fieldname": "erp_remarks",
+   "fieldtype": "Small Text",
+   "label": "ERP Remarks"
+  },
+  {
+   "fieldname": "erp_added_by",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "ERP Added By",
+   "options": "User"
+  },
+  {
+   "fieldname": "secondary_manager_remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fetch_from": "senior_reporting_manager.user_id",
+   "fieldname": "secondary_manager_added_by",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Added By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:(frappe.session.user==doc.r_added_by && frappe.user_roles.includes(\"Reporting Manager\"))||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "reporting_manager_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reporting Manager"
+  },
+  {
+   "fieldname": "reporting_manager_remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "default": "0",
+   "fieldname": "keys_for_drawers_cabinets_etc",
+   "fieldtype": "Check",
+   "label": "Keys for drawers, Cabinets, etc.,"
+  },
+  {
+   "fieldname": "reporting_manager_email_id",
+   "fieldtype": "Select",
+   "label": "Email id",
+   "options": "Delete\nForward"
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Employee Exit HR Plant\")||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "plant_hr_tab",
+   "fieldtype": "Tab Break",
+   "label": "HR Plant"
+  },
+  {
+   "default": "0",
+   "fieldname": "uniforms_helmet",
+   "fieldtype": "Check",
+   "label": "Uniforms Received",
+   "read_only_depends_on": "eval:doc.uniform_not_provided==1"
+  },
+  {
+   "default": "1",
+   "depends_on": "eval:doc.uniforms_helmet && !doc.uniform_not_provided\n",
+   "fieldname": "uniform_no_of_pairs",
+   "fieldtype": "Int",
+   "label": "Uniform No. of Pairs "
+  },
+  {
+   "default": "1",
+   "depends_on": "eval:doc.helmets_received==1 && !doc.helmet_not_provided",
+   "fieldname": "helmet",
+   "fieldtype": "Int",
+   "label": "No. of Helmet"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_id_card",
+   "fieldtype": "Check",
+   "label": "ID Card Received"
+  },
+  {
+   "depends_on": "eval:doc.is_id_card==1",
+   "fieldname": "id_card",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "ID Card"
+  },
+  {
+   "fieldname": "plant_hr_remarks",
+   "fieldtype": "Small Text",
+   "label": "Plant HR Remarks"
+  },
+  {
+   "fieldname": "plant_hr_added_by",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Plant HR Added By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:(frappe.user_roles.includes(\"Employee Exit HR\") && doc.hr_admin==\"Approved\") || frappe.user_roles.includes(\"HR User\") || (frappe.user_roles.includes(\"Employee Exit Account\") && doc.hr_admin==\"Approved\")",
+   "fieldname": "hr_and_administration_tab",
+   "fieldtype": "Tab Break",
+   "label": "HR and Administration F&F"
+  },
+  {
+   "fieldname": "attach_leave_balance",
+   "fieldtype": "Attach",
+   "label": "Attach Leave Balance"
+  },
+  {
+   "depends_on": "eval:doc.attendance==1",
+   "fieldname": "attach_attendance",
+   "fieldtype": "Attach",
+   "label": "Attach Attendance"
+  },
+  {
+   "default": "0",
+   "fieldname": "attendance",
+   "fieldtype": "Check",
+   "label": "Attendance (last 3 months \u2013 reconciliation of advance days)"
+  },
+  {
+   "fieldname": "print_out_of_report",
+   "fieldtype": "Attach",
+   "label": "Print out of report"
+  },
+  {
+   "fieldname": "current_leave_balance",
+   "fieldtype": "Float",
+   "label": "Current Year Leave Balance"
+  },
+  {
+   "fieldname": "locked_pl_leaves_days",
+   "fieldtype": "Float",
+   "label": "Existing Leave Balance"
+  },
+  {
+   "fieldname": "hr_remarks",
+   "fieldtype": "Small Text",
+   "label": "Other Remarks"
+  },
+  {
+   "fieldname": "hr_added_by",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "HR Added By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Employee Exit Travel Desk\")||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "travel_desk_tab",
+   "fieldtype": "Tab Break",
+   "label": "Travel Desk"
+  },
+  {
+   "default": "0",
+   "fieldname": "any_flight_tickets_booked",
+   "fieldtype": "Check",
+   "label": "Any Travel tickets booked"
+  },
+  {
+   "default": "0",
+   "fieldname": "hotel_reservations_made",
+   "fieldtype": "Check",
+   "label": "Hotel reservations made"
+  },
+  {
+   "fieldname": "visa_application_status",
+   "fieldtype": "Data",
+   "label": "Status of any visa applications or processes underway"
+  },
+  {
+   "fieldname": "travel_related_arrangements",
+   "fieldtype": "Data",
+   "label": "Any other travel-related arrangements or obligations."
+  },
+  {
+   "default": "0",
+   "fieldname": "company_car",
+   "fieldtype": "Check",
+   "label": "Company Car (if any)"
+  },
+  {
+   "fieldname": "datetime",
+   "fieldtype": "Datetime",
+   "label": "DateTime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "travel_desk_remarks",
+   "fieldtype": "Small Text",
+   "label": "Travel Desk Remarks"
+  },
+  {
+   "fieldname": "travel_desk_added_by",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Travel Desk Added by",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"HR User\")||frappe.user_roles.includes(\"Employee Exit Account\")",
+   "fieldname": "finance_and_accounts_tab",
+   "fieldtype": "Tab Break",
+   "label": "Finance and Accounts"
+  },
+  {
+   "fieldname": "any_loan_against_salary",
+   "fieldtype": "Select",
+   "label": "Any Loan Against salary",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "any_advance_paid",
+   "fieldtype": "Select",
+   "label": "Any Advance paid and remain unsettled",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "iternational_team_deduction",
+   "fieldtype": "Select",
+   "label": "Incase International Team \u2013 Deduction to be made for Business Kit, Trolley Bag , mobile instrument etc, if any",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "multi_line",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "finance_datetime",
+   "fieldtype": "Datetime",
+   "label": "DateTime"
+  },
+  {
+   "fieldname": "faddedby",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Added by",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "pending_collection",
+   "fieldtype": "Check",
+   "label": "Pending Collection, Other Account Receivable Issues and Distributor Issues, \u2018C\u2019 Form, if any"
+  },
+  {
+   "default": "0",
+   "fieldname": "noc_from_customers",
+   "fieldtype": "Check",
+   "label": "NOC from Customers, Distributors, (as applicable)"
+  },
+  {
+   "fieldname": "cc_remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "cc_datetime",
+   "fieldtype": "Datetime",
+   "label": "DateTime",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cc_added_by",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Added By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "division_wise_status_tab",
+   "fieldtype": "Tab Break",
+   "label": "Division wise status"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "d_reporting_manager",
+   "fieldtype": "Select",
+   "label": "Reporting Manager",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "it",
+   "fieldtype": "Select",
+   "label": "IT Asset",
+   "options": "Pending\nApproved\nRejected\nPartially Approved"
+  },
+  {
+   "fieldname": "it_email",
+   "fieldtype": "Select",
+   "label": "IT (Email)",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "erp",
+   "fieldtype": "Select",
+   "label": "ERP (IT Software)",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "hr_admin",
+   "fieldtype": "Select",
+   "label": "HR Admin",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "finance_and_accounts",
+   "fieldtype": "Select",
+   "label": "Finance and Accounts",
+   "options": "Pending\nApproved\nRejected\nPartially Approved"
+  },
+  {
+   "fieldname": "travel_desk",
+   "fieldtype": "Select",
+   "label": "Travel Desk",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "credit_control",
+   "fieldtype": "Select",
+   "label": "Credit Control",
+   "options": "Not Applicable\nPending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "hr",
+   "fieldtype": "Select",
+   "label": "HR Plant",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "d_access_card",
+   "fieldtype": "Select",
+   "label": "Access Card",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "f_and_f_statement",
+   "fieldtype": "Select",
+   "label": "F and F Statement",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Employee Exit Access Card\")||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "access_card_tab",
+   "fieldtype": "Tab Break",
+   "label": "Access Card"
+  },
+  {
+   "fieldname": "a_is_access_card",
+   "fieldtype": "Select",
+   "label": "Access Card Received",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "a_remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"HR User\")||(frappe.user_roles.includes(\"Employee Exit Account\")&&doc.finance_and_accounts==\"Approved\")",
+   "fieldname": "f_and_f_statement_tab",
+   "fieldtype": "Tab Break",
+   "label": "F and F Statement"
+  },
+  {
+   "fieldname": "kindly_upload_f_and_f_statement",
+   "fieldtype": "Attach",
+   "label": "Kindly Upload F and F Statement"
+  },
+  {
+   "fieldname": "final_approval",
+   "fieldtype": "Date",
+   "label": "Final Approval"
+  },
+  {
+   "fieldname": "f_and_f_statement_sent",
+   "fieldtype": "Date",
+   "label": "F and F Statement Sent"
+  },
+  {
+   "fieldname": "forwarded_to_accounts_team",
+   "fieldtype": "Date",
+   "label": "Forwarded to Accounts Team"
+  },
+  {
+   "default": "0",
+   "fieldname": "if_company_car",
+   "fieldtype": "Check",
+   "label": "If Company Car"
+  },
+  {
+   "fieldname": "car_number",
+   "fieldtype": "Data",
+   "label": "Car Number"
+  },
+  {
+   "fieldname": "upload_rc_book_copy",
+   "fieldtype": "Attach",
+   "label": "Upload RC Book Copy"
+  },
+  {
+   "fieldname": "hand_over_remarks",
+   "fieldtype": "Data",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "hand_over_things",
+   "fieldtype": "Table",
+   "label": "List of Things Handed Over to Section Incharge",
+   "options": "Hand Over Assests"
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Employee Exit Asset\")||frappe.user_roles.includes(\"HR User\") || frappe.user_roles.includes(\"Employee Exit Account\") ",
+   "fieldname": "it_section_tab",
+   "fieldtype": "Tab Break",
+   "label": "IT Section (Asset transfer form mandatory to be attached)",
+   "show_dashboard": 1
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Credit Control & Distribution\")||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "ccad_tab",
+   "fieldtype": "Tab Break",
+   "label": "Credit Control and Distribution (Incase of Sales Employee)"
+  },
+  {
+   "fieldname": "column_break_uaff",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "reporting_to.user_id",
+   "fieldname": "r_added_by",
+   "fieldtype": "Link",
+   "label": "Added By",
+   "options": "User"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending\nIn-Progress\nCompleted"
+  },
+  {
+   "depends_on": "eval:doc.any_advance_paid===\"Yes\"",
+   "fieldname": "pending_amount",
+   "fieldtype": "Int",
+   "label": "Pending Amount"
+  },
+  {
+   "default": "0",
+   "fieldname": "recovery_applicable",
+   "fieldtype": "Check",
+   "label": "Recovery Applicable"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval: doc.recovery_applicable==1",
+   "fieldname": "recovery_amount",
+   "fieldtype": "Float",
+   "label": "Recovery Amount"
+  },
+  {
+   "default": "0",
+   "fieldname": "recovery_amount_received",
+   "fieldtype": "Check",
+   "label": "Recovery Amount Received"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.recovery_amount_received==1",
+   "fieldname": "amount_recovered",
+   "fieldtype": "Float",
+   "label": "Amount Recovered"
+  },
+  {
+   "fieldname": "resignation_id",
+   "fieldtype": "Link",
+   "label": "Resignation Id",
+   "options": "Employee Separation"
+  },
+  {
+   "fetch_from": "resignation_id.custom_resignaion_type",
+   "fieldname": "resignation_type",
+   "fieldtype": "Select",
+   "label": "Resignation Type",
+   "options": "\nSelf-Initiated (Resignation)\nIntergroup Transfer\nRetirement\nExit Due to Death/Demise",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.any_loan_against_salary==\"Yes\"",
+   "fieldname": "pending_loan_amount",
+   "fieldtype": "Int",
+   "label": "Pending Loan Amount"
+  },
+  {
+   "depends_on": "eval:doc.recovery_amount_received==1",
+   "fieldname": "payment_reference_no",
+   "fieldtype": "Data",
+   "label": "Payment Reference No"
+  },
+  {
+   "default": "Today",
+   "depends_on": "eval:doc.recovery_amount_received==1",
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "label": "Payment Date"
+  },
+  {
+   "depends_on": "eval:doc.recovery_amount_received==1",
+   "fieldname": "updated_f_and_f_statement",
+   "fieldtype": "Attach",
+   "label": "Updated F and F Statement"
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Safty Incharge\")||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "safty_incharge_tab",
+   "fieldtype": "Tab Break",
+   "label": "Safety Incharge"
+  },
+  {
+   "default": "0",
+   "fieldname": "helmets_received",
+   "fieldtype": "Check",
+   "label": "Helmets Received",
+   "read_only_depends_on": "eval:doc.helmet_not_provided==1"
+  },
+  {
+   "default": "0",
+   "fieldname": "any_deductions",
+   "fieldtype": "Check",
+   "label": "Any Deductions"
+  },
+  {
+   "default": "0",
+   "fieldname": "if_damaged_deductions",
+   "fieldtype": "Check",
+   "label": "If Damaged (Deductions)"
+  },
+  {
+   "fieldname": "any_pending_expense_to_be_claimed",
+   "fieldtype": "Select",
+   "label": "Any Pending Expense to be Claimed",
+   "options": "\nYes\nNo"
+  },
+  {
+   "fieldname": "access_added_by",
+   "fieldtype": "Data",
+   "label": "Added By"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "safety_incharge",
+   "fieldtype": "Select",
+   "label": "Safety Incharge",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name"
+  },
+  {
+   "depends_on": "eval:doc.any_pending_advance_settlement == \"Yes\"",
+   "fieldname": "pending_advance_settlement_amount",
+   "fieldtype": "Data",
+   "label": "Amount"
+  },
+  {
+   "depends_on": "eval:doc.reporting_manager_email_id==\"Forward\"",
+   "fieldname": "forward_to",
+   "fieldtype": "Data",
+   "label": "Forward to"
+  },
+  {
+   "default": "0",
+   "fieldname": "helmet_not_provided",
+   "fieldtype": "Check",
+   "label": "Not Provided",
+   "read_only_depends_on": "eval:doc.helmets_received==1"
+  },
+  {
+   "default": "0",
+   "fieldname": "uniform_not_provided",
+   "fieldtype": "Check",
+   "label": "Not Provided",
+   "read_only_depends_on": "eval:doc.uniforms_helmet==1"
+  },
+  {
+   "fetch_from": "resignation_id.custom_actual_last_working_date",
+   "fieldname": "resignation_lwd",
+   "fieldtype": "Date",
+   "label": "Resignation LWD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_aurb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "flight",
+   "fieldtype": "Check",
+   "label": "Flight"
+  },
+  {
+   "fieldname": "column_break_gcyf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "train",
+   "fieldtype": "Check",
+   "label": "Train"
+  },
+  {
+   "fieldname": "column_break_qqcp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "bus",
+   "fieldtype": "Check",
+   "label": "Bus"
+  },
+  {
+   "fieldname": "section_break_haui",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "locked_pl_based_on_march_2021_basic",
+   "fieldtype": "Data",
+   "label": "Locked PL to be paid (based on March 2021 basic)"
+  },
+  {
+   "fieldname": "salary_remarks_column",
+   "fieldtype": "Column Break",
+   "label": "Salary Remarks"
+  },
+  {
+   "fieldname": "total_paid_leaves",
+   "fieldtype": "Float",
+   "label": "Total PL to be paid at current year basic",
+   "read_only": 1
+  },
+  {
+   "fieldname": "salary_remarks",
+   "fieldtype": "Small Text",
+   "label": "Salary Remarks"
+  },
+  {
+   "fieldname": "create_it_asset_form",
+   "fieldtype": "Button",
+   "label": "Create IT Asset Form"
+  },
+  {
+   "fieldname": "it_asset_form",
+   "fieldtype": "Link",
+   "label": "IT Asset Form",
+   "options": "IT Asset Form"
+  },
+  {
+   "fieldname": "consolidated_tab",
+   "fieldtype": "Tab Break",
+   "label": "\u24d8"
+  },
+  {
+   "fieldname": "consolidated_view",
+   "fieldtype": "HTML",
+   "label": "Consolidated View"
+  },
+  {
+   "default": "0",
+   "fetch_from": "resignation_id.custom_manual_relieving",
+   "fetch_if_empty": 1,
+   "fieldname": "manual_relieving",
+   "fieldtype": "Check",
+   "label": "Manual Relieving",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "resignation_id.custom_notice_period_served_",
+   "fetch_if_empty": 1,
+   "fieldname": "notice_period_served",
+   "fieldtype": "Check",
+   "label": "Notice Period Served",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "resignation_id.custom_manual_relieving_date",
+   "fetch_if_empty": 1,
+   "fieldname": "manual_relieving_date",
+   "fieldtype": "Date",
+   "label": "Manual Relieving Date",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "resignation_id.custom_notice_period_to_be_waved_off",
+   "fetch_if_empty": 1,
+   "fieldname": "short_notice_period_to_be_waived_off",
+   "fieldtype": "Check",
+   "label": "Short Notice Period to be Waived off",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "resignation_id.custom_reason",
+   "fetch_if_empty": 1,
+   "fieldname": "reason_for_notice_period_waved_off",
+   "fieldtype": "Small Text",
+   "label": "Reason For Notice Period Waved Off",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fetch_from": "resignation_id.custom_short_notice_period_to_be_deducted",
+   "fetch_if_empty": 1,
+   "fieldname": "short_notice_period_to_be_deducted",
+   "fieldtype": "Check",
+   "label": "Short Notice Period to be Deducted",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "resignation_id.custom_reason_for_notice_period_deducted",
+   "fieldname": "reason_for_notice_period_deducted",
+   "fieldtype": "Small Text",
+   "label": "Reason For Notice Period Deducted",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lsxj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ff_amount",
+   "fieldtype": "Data",
+   "label": "F&F Amount"
+  },
+  {
+   "fieldname": "ff_transaction_number",
+   "fieldtype": "Data",
+   "label": "F&F Transaction Number"
+  },
+  {
+   "fieldname": "ff_amount_disbursement",
+   "fieldtype": "Date",
+   "label": "F&F Amount Disbursement Date"
+  },
+  {
+   "depends_on": "eval:doc.any_flight_tickets_booked==1",
+   "fieldname": "status_of_travel_tickets",
+   "fieldtype": "Select",
+   "label": "Status of Travel Tickets",
+   "options": "\nPending\nUpcoming\nCanceled"
+  },
+  {
+   "depends_on": "eval:doc.hotel_reservations_made==1",
+   "fieldname": "status_of_hotel_reservation",
+   "fieldtype": "Select",
+   "label": "Status of Hotel Reservation",
+   "options": "\nPending\nUpcoming\nCanceled"
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Employee Exist SIM/CUG\")||frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "sim_cardphone_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sim card/Phone"
+  },
+  {
+   "fieldname": "select_simcug",
+   "fieldtype": "Select",
+   "label": "Select Sim/CUG",
+   "options": "\nSim Card\nCUG Plan\nNot Applicable"
+  },
+  {
+   "depends_on": "eval:doc.select_simcug!=\"Not Applicable\"",
+   "fieldname": "sim_or_cug_number",
+   "fieldtype": "Data",
+   "label": "Sim or CUG Number"
+  },
+  {
+   "depends_on": "eval:doc.select_simcug!=\"Not Applicable\"",
+   "fieldname": "status_simcug",
+   "fieldtype": "Select",
+   "label": "Status SIM/CUG",
+   "options": "\nchanged\ndisabled"
+  },
+  {
+   "depends_on": "eval:frappe.user_roles.includes(\"Employee Exit HR\")  || frappe.user_roles.includes(\"HR User\")",
+   "fieldname": "hr_admin_tab",
+   "fieldtype": "Tab Break",
+   "label": "HR Admin"
+  },
+  {
+   "fieldname": "hr_admin_ff",
+   "fieldtype": "Select",
+   "label": "HR Admin F&F",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "default": "0",
+   "fieldname": "confirmation_for_all_departments",
+   "fieldtype": "Check",
+   "label": "Clearance Confirmation from all departments"
+  },
+  {
+   "depends_on": "eval:doc.confirmation_for_all_departments==1",
+   "fieldname": "clearance_remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "incentives",
+   "fieldtype": "Data",
+   "label": "Incentives"
+  },
+  {
+   "fieldname": "recovery_amount_for_hr",
+   "fieldtype": "Data",
+   "label": "Recovery Amount"
+  },
+  {
+   "fieldname": "relieving_letter_status",
+   "fieldtype": "Select",
+   "label": "Relieving Letter Status",
+   "options": "Pending\nSent"
+  },
+  {
+   "fieldname": "experience_letter",
+   "fieldtype": "Select",
+   "label": "Experience letter",
+   "options": "Pending\nSent"
+  },
+  {
+   "fieldname": "phone_and_sim",
+   "fieldtype": "Select",
+   "label": "Phone & SIM",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "depends_on": "eval:doc.if_damaged_deductions==1",
+   "fieldname": "recovery_amount_for_it",
+   "fieldtype": "Data",
+   "label": "Recovery Amount for IT"
+  },
+  {
+   "fieldname": "recovery_amount_for_safety",
+   "fieldtype": "Data",
+   "label": "Recovery Amount for safety (If Applicable)"
+  },
+  {
+   "fieldname": "recovery_amount_for_simcug_if_applicable",
+   "fieldtype": "Data",
+   "label": "Recovery Amount for SIM/CUG (if applicable)"
+  },
+  {
+   "fieldname": "recovery_amount_for_hr_plant_if_applicable",
+   "fieldtype": "Data",
+   "label": "Recovery Amount for HR Plant (If Applicable)"
+  },
+  {
+   "depends_on": "eval:doc.any_deductions==1",
+   "fieldname": "recovery_amount_for_travel",
+   "fieldtype": "Data",
+   "label": "Recovery Amount for Travel"
+  },
+  {
+   "depends_on": "eval:doc.any_pending_expenses == \"Yes\"",
+   "fieldname": "monthly_pending_expenses",
+   "fieldtype": "Table",
+   "label": "Monthly Pending Expenses",
+   "options": "Monthly Pending Expenses"
+  },
+  {
+   "fieldname": "deductions_recovery_details_section",
+   "fieldtype": "Section Break",
+   "label": "Deductions & Recovery Details"
+  },
+  {
+   "fieldname": "it_recovery_amount",
+   "fieldtype": "Data",
+   "label": "IT Recovery Amount"
+  },
+  {
+   "fieldname": "simcug_recovery_amount",
+   "fieldtype": "Data",
+   "label": "SIM/CUG Recovery Amount"
+  },
+  {
+   "fieldname": "hr_plant_recovery_amount",
+   "fieldtype": "Data",
+   "label": "HR Plant Recovery Amount"
+  },
+  {
+   "fieldname": "loan_recovery_amount",
+   "fieldtype": "Data",
+   "label": "Loan Recovery Amount"
+  },
+  {
+   "fieldname": "column_break_jtuh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hr_admin_recovery_amount",
+   "fieldtype": "Data",
+   "label": "HR Admin Recovery Amount"
+  },
+  {
+   "fieldname": "total_pl_to_be_paid",
+   "fieldtype": "Data",
+   "label": "Total PL to be paid"
+  },
+  {
+   "fieldname": "travel_recovery_amount",
+   "fieldtype": "Data",
+   "label": "Travel Recovery Amount"
+  },
+  {
+   "fieldname": "advance_recovery_amount",
+   "fieldtype": "Data",
+   "label": "Advance Recovery Amount"
+  },
+  {
+   "fieldname": "total_recovery_amount",
+   "fieldtype": "Data",
+   "label": "Total Recovery Amount"
+  },
+  {
+   "fieldname": "safety_recovery_amount",
+   "fieldtype": "Data",
+   "label": "Safety Recovery Amount"
+  },
+  {
+   "fieldname": "additions_reimbursement_details_section",
+   "fieldtype": "Section Break",
+   "label": "Additions & Reimbursement Details"
+  },
+  {
+   "fieldname": "incentives_to_be_paid",
+   "fieldtype": "Data",
+   "label": "incentives to be Paid"
+  },
+  {
+   "fieldname": "pending_expenses",
+   "fieldtype": "Table",
+   "label": "Pending Expenses",
+   "options": "Monthly Pending Expenses"
+  },
+  {
+   "depends_on": "eval:doc.any_pending_expense_to_be_claimed==\"Yes\"",
+   "fieldname": "f_and_f_expenses",
+   "fieldtype": "Table",
+   "label": "F and F Expenses",
+   "options": "Monthly Pending Expenses"
+  },
+  {
+   "fieldname": "total_reimbursment_amount",
+   "fieldtype": "Data",
+   "label": "Total Reimbursment Amount"
+  },
+  {
+   "fieldname": "total_amount_to_be__paid_from_pl",
+   "fieldtype": "Data",
+   "label": "Total Amount to be  paid from PL"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "IT Asset Form",
+   "link_fieldname": "no_dues_clearance"
+  }
+ ],
+ "modified": "2025-10-14 16:53:28.214237",
+ "modified_by": "Administrator",
+ "module": "Employee Separation",
+ "name": "No Dues Clearance",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

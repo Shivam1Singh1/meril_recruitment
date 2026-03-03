@@ -1,0 +1,101 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-01-16 19:37:36.458737",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "travel_type",
+  "from",
+  "depart_from",
+  "flight_depart_from",
+  "arrive_at",
+  "to",
+  "flight_arrive_at",
+  "travel_date",
+  "remarks",
+  "travel_remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "travel_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Travel Type",
+   "options": "\nTrain\nAir\nBus\nCar"
+  },
+  {
+   "fieldname": "travel_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Travel Date"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "travel_remarks",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Travel Remarks"
+  },
+  {
+   "depends_on": "eval:doc.travel_type==\"Train\"",
+   "fieldname": "depart_from",
+   "fieldtype": "Link",
+   "label": "Depart From",
+   "options": "Train City Master"
+  },
+  {
+   "depends_on": "eval:doc.travel_type==\"Train\"",
+   "fieldname": "arrive_at",
+   "fieldtype": "Link",
+   "label": "Arrive At",
+   "options": "Train City Master"
+  },
+  {
+   "depends_on": "eval:doc.travel_type==\"Air\"",
+   "fieldname": "flight_depart_from",
+   "fieldtype": "Link",
+   "label": "Flight Depart From",
+   "options": "Flight City Master"
+  },
+  {
+   "depends_on": "eval:doc.travel_type==\"Air\"",
+   "fieldname": "flight_arrive_at",
+   "fieldtype": "Link",
+   "label": "Flight Arrive At",
+   "options": "Flight City Master"
+  },
+  {
+   "depends_on": "eval: doc.travel_type != \"Train\" && doc.travel_type != \"Air\"\n",
+   "fieldname": "from",
+   "fieldtype": "Data",
+   "label": "From"
+  },
+  {
+   "depends_on": "eval: doc.travel_type != \"Train\" && doc.travel_type != \"Air\"\n",
+   "fieldname": "to",
+   "fieldtype": "Data",
+   "label": "To"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-28 12:14:30.213554",
+ "modified_by": "Administrator",
+ "module": "Meril Recruitment",
+ "name": "Travel Desk",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

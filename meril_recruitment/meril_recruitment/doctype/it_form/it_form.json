@@ -1,0 +1,96 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-01-16 19:13:34.696404",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "systems",
+  "companyspecification",
+  "business_justification",
+  "business_remarks",
+  "delivery_date",
+  "it_remarks",
+  "is_stock_available",
+  "required_delivery_date",
+  "stock_delivery_date",
+  "procurement_team_response"
+ ],
+ "fields": [
+  {
+   "fieldname": "systems",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Systems",
+   "options": "\nPerformance PC\nLaptop\nPrinter\nInternet\nLimited Internet\nAdditional Screens\nKeyboard\nMouse\nHeadphones"
+  },
+  {
+   "fieldname": "companyspecification",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Company/Specification"
+  },
+  {
+   "fieldname": "business_justification",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Business Justification",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "delivery_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Delivery Date"
+  },
+  {
+   "fieldname": "business_remarks",
+   "fieldtype": "Small Text",
+   "label": "Business Remarks",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "it_remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "IT Remarks"
+  },
+  {
+   "fieldname": "is_stock_available",
+   "fieldtype": "Select",
+   "label": "Is stock available",
+   "options": "\nYes\nNo"
+  },
+  {
+   "depends_on": "eval:doc.is_stock_available == \"No\"",
+   "fieldname": "stock_delivery_date",
+   "fieldtype": "Date",
+   "label": "Stock Delivery Date"
+  },
+  {
+   "depends_on": "eval:doc.is_stock_available == \"No\"",
+   "fieldname": "procurement_team_response",
+   "fieldtype": "Small Text",
+   "label": "Procurement Team Response"
+  },
+  {
+   "depends_on": "eval:doc.is_stock_available == \"No\"",
+   "fieldname": "required_delivery_date",
+   "fieldtype": "Date",
+   "label": "Required Delivery Date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-01-23 10:26:04.315009",
+ "modified_by": "Administrator",
+ "module": "Meril Recruitment",
+ "name": "IT Form",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

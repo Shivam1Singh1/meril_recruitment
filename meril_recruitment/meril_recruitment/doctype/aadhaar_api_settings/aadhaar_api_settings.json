@@ -1,0 +1,67 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-20 03:58:58.852929",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "authentication_url",
+  "aadhaar_validation_url",
+  "column_break_qudk",
+  "client_id",
+  "client_secret"
+ ],
+ "fields": [
+  {
+   "description": "Ex: https://api.cygnetfintech.com/iamapi/authenticate/get_token",
+   "fieldname": "authentication_url",
+   "fieldtype": "Data",
+   "label": "Authentication URL"
+  },
+  {
+   "description": "Ex: https://api.cygnetfintech.com/apihub/Fintech/validateaadhaar",
+   "fieldname": "aadhaar_validation_url",
+   "fieldtype": "Data",
+   "label": "Aadhaar Validation URL"
+  },
+  {
+   "fieldname": "column_break_qudk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client_id",
+   "fieldtype": "Data",
+   "label": "Client ID"
+  },
+  {
+   "fieldname": "client_secret",
+   "fieldtype": "Data",
+   "label": "Client Secret"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-10-20 04:04:31.805715",
+ "modified_by": "Administrator",
+ "module": "Meril Recruitment",
+ "name": "Aadhaar API Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,46 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-02-21 11:53:18.942721",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ocr_api_endpoint",
+  "ocr_api_key"
+ ],
+ "fields": [
+  {
+   "fieldname": "ocr_api_endpoint",
+   "fieldtype": "Data",
+   "label": "OCR API Endpoint"
+  },
+  {
+   "fieldname": "ocr_api_key",
+   "fieldtype": "Data",
+   "label": "OCR API Key"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-02-21 11:59:18.529868",
+ "modified_by": "Administrator",
+ "module": "Meril Recruitment",
+ "name": "Resume OCR API Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

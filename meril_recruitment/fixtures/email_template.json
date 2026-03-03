@@ -1,0 +1,192 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-16 16:58:08.341847",
+  "name": "Resignation Mail to HR Department",
+  "response": "<div class=\"ql-editor read-mode\"><p><font>Dear Sir/Madam,</font></p><p><font>We have received the resignation notice from Employee Name: {{doc.employee_name}} &amp; Employee Code: {{doc.employee}}</font></p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"row-qlhx\"><font>Company</font></td><td data-row=\"row-qlhx\">{{doc.company}}</td></tr><tr><td data-row=\"row-ag3p\"><font>Emp Code</font></td><td data-row=\"row-ag3p\">{{doc.employee}}</td></tr><tr><td data-row=\"insert-table\"><font>Name</font></td><td data-row=\"insert-table\">{{doc.employee_name}}</td></tr><tr><td data-row=\"row-4104\"><font>Department</font></td><td data-row=\"row-4104\">{{doc.department}}</td></tr><tr><td data-row=\"row-97gp\"><font>Designation</font></td><td data-row=\"row-97gp\">{{doc.designation}}</td></tr><tr><td data-row=\"insert-table\"><font>DOR</font></td><td data-row=\"insert-table\">{{doc.custom_resignation_date}}</td></tr><tr><td data-row=\"insert-row-below\"><font>Immediate Boss</font></td><td data-row=\"insert-row-below\">{{doc.custom_reporting_manager_name}}</td></tr><tr><td data-row=\"row-s1j3\"><font>Reporting Manager</font></td><td data-row=\"row-s1j3\">{{doc.custom_secondary_reporting_manager_name}}</td></tr></tbody></table><p><font>Thanks &amp; Regards,</font></p><p><font>HR Admin</font></p></div>",
+  "response_html": null,
+  "subject": "Resignation Notification - {{doc.employee_name}} - {{doc.employee}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-12 15:17:37.912125",
+  "name": "Resignation 1st Reporting Manager",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{doc.custom_reporting_manager_name}} -&nbsp;${{doc.custom_reporting_manager}},</p><p><br></p><p>The Resignation has been submitted by {{doc.employee_name}} - {{doc.employee}}.</p><p><br></p><p>Kindly update relieving date through below link.</p><p><br></p><p><a href=\"{{url}}\" rel=\"noopener noreferrer\">Click here to open Resignation Form</a></p><p><br></p><p>Note:</p><p><br></p><p>Please select manual relieving check-box and select manual relieving date.</p><p>Once you update these details, you will have an approval email for the same.</p><p><br></p><p>Thanks &amp; Regards,</p><p>{{doc.employee}}</p><p>{{doc.employee_name}}</p></div>",
+  "response_html": null,
+  "subject": "Resignation Approval For F&F Process – {{doc.employee_name}} , {{doc.employee}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-12 15:25:16.258140",
+  "name": "Resignation Mail to Secondary Reporting Manager",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{doc.custom_secondary_reporting_manager_name}} -&nbsp;${{doc.custom_secondary_reporting_manager}},</p><p><br></p><p>Kindly update relieving date through below link.</p><p><br></p><p><a href=\"{{url}}\" rel=\"noopener noreferrer\">Click here to open Resignation Form</a></p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"row-qlhx\"><font>Company</font></td><td data-row=\"row-qlhx\">{{doc.company}}</td></tr><tr><td data-row=\"row-ag3p\"><font>Emp Code</font></td><td data-row=\"row-ag3p\">{{doc.employee}}</td></tr><tr><td data-row=\"insert-table\"><font>Name</font></td><td data-row=\"insert-table\">{{doc.employee_name}}</td></tr><tr><td data-row=\"row-4104\"><font>Department</font></td><td data-row=\"row-4104\">{{doc.department}}</td></tr><tr><td data-row=\"row-97gp\"><font>Designation</font></td><td data-row=\"row-97gp\">{{doc.designation}}</td></tr><tr><td data-row=\"insert-table\"><font>DOR</font></td><td data-row=\"insert-table\">{{doc.custom_resignation_date}}</td></tr><tr><td data-row=\"insert-row-below\"><font>Immediate Boss</font></td><td data-row=\"insert-row-below\">{{doc.custom_reporting_manager_name}}</td></tr><tr><td data-row=\"row-s1j3\"><font>Reporting Manager</font></td><td data-row=\"row-s1j3\">{{doc.custom_secondary_reporting_email}}</td></tr></tbody></table><p><font>Thanks &amp; Regards,</font></p><p><font>HR Admin</font></p></div>",
+  "response_html": null,
+  "subject": "Resignation Approval For F&F Process – {{doc.employee_name}} , {{doc.employee}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-12 15:32:09.578459",
+  "name": "Rejection Resignation Mail By Reporting Manager",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{doc.employee_name}} - {{doc.employee_code}},</p><p><br></p><p><font>Your Resignation has been rejected by your Reporting manager.</font></p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"row-qlhx\"><font>Company</font></td><td data-row=\"row-qlhx\">{{doc.company}}</td></tr><tr><td data-row=\"row-ag3p\"><font>Emp Code</font></td><td data-row=\"row-ag3p\">{{doc.employee}}</td></tr><tr><td data-row=\"insert-table\"><font>Name</font></td><td data-row=\"insert-table\">{{doc.employee_name}}</td></tr><tr><td data-row=\"row-4104\"><font>Department</font></td><td data-row=\"row-4104\">{{doc.department}}</td></tr><tr><td data-row=\"row-97gp\"><font>Designation</font></td><td data-row=\"row-97gp\">{{doc.designation}}</td></tr><tr><td data-row=\"insert-table\"><font>DOR</font></td><td data-row=\"insert-table\">{{doc.custom_resignation_date}}</td></tr><tr><td data-row=\"insert-row-below\"><font>Immediate Boss</font></td><td data-row=\"insert-row-below\">{{doc.custom_reporting_manager_name}}</td></tr><tr><td data-row=\"row-s1j3\"><font>Reporting Manager</font></td><td data-row=\"row-s1j3\">{{doc.custom_secondary_reporting_email}}</td></tr></tbody></table><p><font>Thanks &amp; Regards,</font></p><p><font>HR Admin</font></p></div>",
+  "response_html": null,
+  "subject": "Resignation Rejected - {{doc.employee_name}} - {{doc.employee}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-12 15:42:42.620555",
+  "name": "Senior Reporting Manager Approval mail of Resignation",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{doc.employee_name}} - {{doc.employee}},</p><p><br></p><p><font>Your Resignation has been accepted; kindly make sure to complete your exit interview and No Due clearance form on last 2 days of your exit.</font></p><p><br></p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"row-qlhx\"><font>Company</font></td><td data-row=\"row-qlhx\">{{doc.company}}</td></tr><tr><td data-row=\"row-ag3p\"><font>Emp Code</font></td><td data-row=\"row-ag3p\">{{doc.employee}}</td></tr><tr><td data-row=\"insert-table\"><font>Name</font></td><td data-row=\"insert-table\">{{doc.employee_name}}</td></tr><tr><td data-row=\"row-4104\"><font>Department</font></td><td data-row=\"row-4104\">{{doc.department}}</td></tr><tr><td data-row=\"row-97gp\"><font>Designation</font></td><td data-row=\"row-97gp\">{{doc.designation}}</td></tr><tr><td data-row=\"insert-table\"><font>DOR</font></td><td data-row=\"insert-table\">{{doc.custom_resignation_date}}</td></tr><tr><td data-row=\"insert-row-below\"><font>Immediate Boss</font></td><td data-row=\"insert-row-below\">{{doc.custom_reporting_manager_name}}</td></tr><tr><td data-row=\"row-s1j3\"><font>Reporting Manager</font></td><td data-row=\"row-s1j3\">{{doc.custom_secondary_reporting_email}}</td></tr></tbody></table><p><font>Thanks &amp; Regards,</font></p><p><font>HR Admin</font></p></div>",
+  "response_html": null,
+  "subject": "Resignation Accepted - {{doc.employee_name}} - {{doc.employee}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-12 15:59:17.398923",
+  "name": "Rejection Resignation Mail By Senior Reporting Manager",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{doc.employee_name}} - {{doc.employee_code}},</p><p><br></p><p><font>Your Resignation has been Rejected by Senior Reporting Manager.</font></p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"row-qlhx\"><font>Company</font></td><td data-row=\"row-qlhx\">{{doc.company}}</td></tr><tr><td data-row=\"row-ag3p\"><font>Emp Code</font></td><td data-row=\"row-ag3p\">{{doc.employee}}</td></tr><tr><td data-row=\"insert-table\"><font>Name</font></td><td data-row=\"insert-table\">{{doc.employee_name}}</td></tr><tr><td data-row=\"row-4104\"><font>Department</font></td><td data-row=\"row-4104\">{{doc.department}}</td></tr><tr><td data-row=\"row-97gp\"><font>Designation</font></td><td data-row=\"row-97gp\">{{doc.designation}}</td></tr><tr><td data-row=\"insert-table\"><font>DOR</font></td><td data-row=\"insert-table\">{{doc.custom_resignation_date}}</td></tr><tr><td data-row=\"insert-row-below\"><font>Immediate Boss</font></td><td data-row=\"insert-row-below\">{{doc.custom_reporting_manager_name}}</td></tr><tr><td data-row=\"row-s1j3\"><font>Reporting Manager</font></td><td data-row=\"row-s1j3\">{{doc.custom_secondary_reporting_email}}</td></tr></tbody></table><p><font>Thanks &amp; Regards,</font></p><p><font>HR Admin</font></p></div>",
+  "response_html": null,
+  "subject": "Resignation Rejected - {{doc.employee_name}} - {{doc.employee}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-12 16:19:34.832882",
+  "name": "Reminder for Exit Interview and No due Clearance Form",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{emp_name}},</p><p><br></p><p>As part of the exit process from {{company}}, we kindly request that you complete the Due Clearance Form to ensure a smooth and efficient transition. This form is essential for finalizing your departure and ensuring that all necessary procedures are adhered to.</p><p>Please follow the steps below to complete the process:</p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Access the Exit Form through the following link: </li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Complete the Form: Fill out all required sections of the form. Be sure to provide any necessary information related to company property, outstanding tasks, and relevant feedback.</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><font>Link : - {{url}}</font></li></ol><p><br></p><p>If you have any questions or need assistance with the form, do not hesitate to reach out to HR Department. Your cooperation in this matter is greatly appreciated and will help ensure all matters are resolved promptly.</p><p>Thank you for your attention to this important step. We wish you all the best in your future endeavors.</p><p><br></p><p>Best Regards,</p><p>Team HR</p></div>",
+  "response_html": null,
+  "subject": "Reminder for Exit Interview and No due Clearance",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-16 19:35:46.878450",
+  "name": "After Completion of Exit Interview",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{employee_name}},</p><p><br></p><p>Your Exit Interview is Completed, Make sure you also Complete No-Due Clearance Form.&nbsp;</p><p><br></p><p><u><a href=\"{{url}}\" rel=\"noopener noreferrer\"><font>Click Here to</font> fill the form</a></u></p><p><u><font>﻿</font></u></p><p>Ignore if already completed.</p><p><br></p><p>For any further assistance contact HR.</p><p><br></p><p>Thanks &amp; Regards,</p><p>HR Department</p></div>",
+  "response_html": null,
+  "subject": "Exit Interview Completed - {{doc.employee_name}} - {{doc.name}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-12 16:26:48.623820",
+  "name": "After Completion of No-Due Clearance Form",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{name_of_employee}},</p><p><br></p><p>Your No Due Clearance Form is completed</p><p><br></p><p>For any further assistance contact HR.</p><p><br></p><p>Thanks &amp; Regards,</p><p>HR Department</p></div>",
+  "response_html": null,
+  "subject": "No Due Clearance Completed - {{name_of_employee}} -{{employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:17:04.881106",
+  "name": "Send Mail to Travel Desk",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Travel Desk Team,</p><p><br></p><p>To ensure a smooth and timely clearance process, could you please check and provide details on any tickets, visa in process or hotel reservations that were booked for this employee?</p><p><br></p><p><font>Below are the details of the employee in question:</font></p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-column-right\">Employee Name</td><td data-row=\"insert-column-right\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-8ufb\">Employee ID</td><td data-row=\"row-8ufb\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-dxkp\">Department</td><td data-row=\"row-dxkp\">{{doc.department}}</td></tr><tr><td data-row=\"row-uy04\">Last Working Day</td><td data-row=\"row-uy04\">{{doc.last_working_date}}</td></tr></tbody></table><p><strong><u><a href=\"{{url}}\" rel=\"noopener noreferrer\"><font>Click here to view form</font></a></u></strong></p><p><br></p><p>Please review and provide details on the following for the employee:</p><p><br></p><p>&nbsp;&nbsp;1. Any flight tickets booked (upcoming or pending).</p><p>&nbsp;&nbsp;2. Hotel reservations made (upcoming or pending).</p><p>&nbsp;&nbsp;3. Status of any visa applications or processes underway.</p><p>&nbsp;&nbsp;4. Any other travel-related arrangements or obligations.</p><p>Once you have verified the above details, please provide a summary of any outstanding travel arrangements or expenses. If there are any documents or additional information required from my side, please let me know, and I will provide them promptly.</p><p><br></p><p>Regards,</p><p>HR Team</p></div>",
+  "response_html": null,
+  "subject": "Request for Travel Booking Clearance for Full and Final Settlement - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:18:52.107946",
+  "name": "Send Mail To HR Plant",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Team,</p><p><br></p><p>We request your assistance in completing the full and final clearance process for {{doc.name_of_employee}}, who has recently concluded their employment with our company. As part of the clearance procedure, we need to ensure that all company property, including uniforms, helmets &amp; ID Card has been returned.</p><p><br></p><p><font>Below are the details of the employee:</font></p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-column-right\">Employee Name</td><td data-row=\"insert-column-right\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-8ufb\">Employee ID</td><td data-row=\"row-8ufb\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-dxkp\">Department</td><td data-row=\"row-dxkp\">{{doc.department}}</td></tr><tr><td data-row=\"row-uy04\">Last Working Day</td><td data-row=\"row-uy04\">{{doc.last_working_date}}</td></tr></tbody></table><p><font>Could you please confirm if the following items issued to the employee have been returned?</font></p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><font>Company Uniform</font></li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><font>Company Helmet</font></li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><font>ID Card</font></li></ol><p><br></p><p><font>Your prompt verification of the return of these items will help us proceed with the final settlement process. If any items are still pending return or if there are any discrepancies, please let us know so we can address them accordingly.</font></p><p><br></p><p>Regards,</p><p>HR Team</p></div>",
+  "response_html": null,
+  "subject": "Request to Verify Return of Company Uniform for Employee's Clearance - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:20:26.932683",
+  "name": "Send Mail To Access Card",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Team,</p><p><br></p><p>We request your assistance in completing the full and final clearance process for {{doc.name_of_employee}}, who has recently concluded their employment with our company. As part of the clearance procedure, we need to ensure that all company property, including Access Card has been returned.</p><p><br></p><p>Below are the details of the employee:</p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-column-right\">Employee Name</td><td data-row=\"insert-column-right\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-8ufb\">Employee ID</td><td data-row=\"row-8ufb\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-dxkp\">Department</td><td data-row=\"row-dxkp\">{{doc.department}}</td></tr><tr><td data-row=\"row-uy04\">Last Working Day</td><td data-row=\"row-uy04\">{{doc.last_working_date}}</td></tr></tbody></table><p><br></p><p><font>Could you please confirm if the following items issued to the employee have been returned?</font></p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><font>Access Card</font></li></ol><p><br></p><p><font>Your prompt verification of the return of these items will help us proceed with the final settlement process. If any items are still pending return or if there are any discrepancies, please let us know so we can address them accordingly.</font></p><p><font><span class=\"ql-cursor\">﻿</span></font></p><p>Regards,</p><p>HR Team</p><p><br></p></div>",
+  "response_html": null,
+  "subject": "Request to Verify Return of Access Card for Employee's Clearance - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:21:48.145747",
+  "name": "Send Mail to Credit Control Department",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Team,</p><p><br></p><p>We request your assistance in verifying the completion of the handover process for {{doc.name_of_employee}}, who has recently concluded their tenure with our company. This verification is essential to proceed with the full and final settlement for the employee.</p><p><br></p><p>Below are the details of the employee for your reference:</p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-column-right\">Employee Name</td><td data-row=\"insert-column-right\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-8ufb\">Employee ID</td><td data-row=\"row-8ufb\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-dxkp\">Department</td><td data-row=\"row-dxkp\">{{doc.department}}</td></tr><tr><td data-row=\"row-uy04\">Last Working Day</td><td data-row=\"row-uy04\">{{doc.last_working_date}}</td></tr></tbody></table><p><strong><u><a href=\"{{url}}\" rel=\"noopener noreferrer\"><font>Click here to view form</font></a></u></strong></p><p><br></p><p>Could you please confirm the following:</p><p><br></p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Has&nbsp;{{doc.name_of_employee}} completed the handover of all responsibilities and tasks?</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Have all necessary documents, files, and equipment been handed over properly?</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Is there any pending work or issues that need to be addressed?</li></ol><p><br></p><p>Your prompt confirmation on the above points will enable us to finalize the clearance process without any delays. If there are any concerns or incomplete tasks, please provide details so we can take the necessary steps to resolve them.</p><p><br></p><p>Regards,</p><p>HR Team</p><p><br></p><p><br></p></div>",
+  "response_html": null,
+  "subject": "Request to Verify Credits for Employee's Clearance - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:24:07.697113",
+  "name": "Trigger Mail to IT Department (Software)",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Team,</p><p><br></p><p>As part of the full and final settlement process for our departing employee {{doc.name_of_employee}}, who has resigned from his/her position we require a thorough asset clearance from the IT department.</p><p><br></p><p>Please find below the relevant details of the employee:</p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-row-below\">Employee Name</td><td data-row=\"insert-row-below\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-kon1\">Employee ID</td><td data-row=\"row-kon1\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-uhbz\">Department</td><td data-row=\"row-uhbz\">{{doc.department}}</td></tr><tr><td data-row=\"row-jp8x\">Date of resignation</td><td data-row=\"row-jp8x\">{{doc.resigned_on}}</td></tr><tr><td data-row=\"insert-table\">Last Working Day</td><td data-row=\"insert-table\">{{doc.last_working_date}}</td></tr></tbody></table><p><br></p><p>Kindly click on the below mentioned link and perform the necessary checks and confirm the return and condition of the following assets if any assigned to&nbsp;{{doc.name_of_employee}}</p><p><br></p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Email ID - {{doc.email_id}}</li></ol><p><br></p><p><u><a href=\"{{url}}\" rel=\"noopener noreferrer\"><font>Click Here to View Form</font></a></u></p><p><br></p><p>Please ensure that all company data is securely backed up and transferred to the appropriate storage or personnel, and that all access rights granted to&nbsp;{{doc.name_of_employee}}&nbsp;are revoked post their last working day.</p><p><br></p><p>Your prompt assistance in this matter is highly appreciated to facilitate a smooth and efficient full and final settlement process.</p><p><br></p><p>Regards,</p><p>Team HR</p><p><br></p><p><br></p></div>",
+  "response_html": null,
+  "subject": "Request for Employee IT Clearance for Full and Final Settlement - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:27:57.559245",
+  "name": "IT Department (Hardware)",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Team,</p><p><br></p><p>As part of the full and final settlement process for our departing employee {{doc.name_of_employee}}, who has resigned from his/her position we require a thorough asset clearance from the IT department.</p><p><br></p><p>Please find below the relevant details of the employee:</p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-row-below\">Employee Name</td><td data-row=\"insert-row-below\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-kon1\">Employee ID</td><td data-row=\"row-kon1\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-uhbz\">Department</td><td data-row=\"row-uhbz\">{{doc.department}}</td></tr><tr><td data-row=\"row-jp8x\">Date of resignation</td><td data-row=\"row-jp8x\">{{doc.resigned_on}}</td></tr><tr><td data-row=\"insert-table\">Last Working Day</td><td data-row=\"insert-table\">{{doc.last_working_date}}</td></tr></tbody></table><p><br></p><p>Kindly click on the below mentioned link and perform the necessary checks and confirm the return and condition of the following assets if any assigned to&nbsp;{{doc.name_of_employee}}</p><p><br></p><p><u><a href=\"{{url}}\" rel=\"noopener noreferrer\"><font>Click Here to View Form</font></a></u></p><p><br></p><p>Please ensure that all company data is securely backed up and transferred to the appropriate storage or personnel, and that all access rights granted to&nbsp;{{doc.name_of_employee}}&nbsp;are revoked post their last working day.</p><p><br></p><p>Your prompt assistance in this matter is highly appreciated to facilitate a smooth and efficient full and final settlement process.</p><p><br></p><p>Regards,</p><p>Team HR</p><p><br></p><p><br></p></div>",
+  "response_html": null,
+  "subject": "Request for Employee Asset Clearance for Full and Final Settlement - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:33:27.065676",
+  "name": "IT (SAP)",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Team,</p><p><br></p><p>As part of the full and final settlement process for our departing employee {{doc.name_of_employee}}, who has resigned from his/her position we require a thorough asset clearance from the IT department.</p><p><br></p><p>Please find below the relevant details of the employee:</p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-row-below\">Employee Name</td><td data-row=\"insert-row-below\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-kon1\">Employee ID</td><td data-row=\"row-kon1\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-uhbz\">Department</td><td data-row=\"row-uhbz\">{{doc.department}}</td></tr><tr><td data-row=\"row-jp8x\">Date of resignation</td><td data-row=\"row-jp8x\">{{doc.resigned_on}}</td></tr><tr><td data-row=\"insert-table\">Last Working Day</td><td data-row=\"insert-table\">{{doc.last_working_date}}</td></tr></tbody></table><p>Kindly click on the below mentioned link and perform the necessary checks and confirm the return and condition of the following assets if any assigned to&nbsp;{{doc.name_of_employee}}:</p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>SAP ID</strong></li></ol><p><br></p><p><u><a href=\"{{url}}\" rel=\"noopener noreferrer\"><font>Click Here to View Form</font></a></u></p><p><br></p><p>Please ensure that all company data is securely backed up and transferred to the appropriate storage or personnel, and that all access rights granted to&nbsp;{{doc.name_of_employee}}&nbsp;are revoked post their last working day.</p><p><br></p><p>Your prompt assistance in this matter is highly appreciated to facilitate a smooth and efficient full and final settlement process.</p><p><br></p><p><font>Regards,</font></p><p><font>Team HR</font></p><p><br></p><p><br></p></div>",
+  "response_html": null,
+  "subject": " Request for Employee SAP ID Closure for Full and Final Settlement - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:39:42.731396",
+  "name": "After Approvals IT Departments Trigger Mail to Reporting Manager",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Sir/Mam,</p><p>We request your assistance in verifying the completion of the handover process for {{doc.name_of_employee}}, who has recently concluded their tenure with our company. This verification is essential to proceed with the full and final settlement for the employee.</p><p><br></p><p><a href=\"{{url}}\" rel=\"noopener noreferrer\">Click Here to View Form</a></p><p><br></p><p>Below are the details of the employee for your reference:</p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-column-right\">Employee Name</td><td data-row=\"insert-column-right\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-8ufb\">Employee ID</td><td data-row=\"row-8ufb\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-dxkp\">Department</td><td data-row=\"row-dxkp\">{{doc.department}}</td></tr><tr><td data-row=\"row-uy04\">Last Working Day</td><td data-row=\"row-uy04\">{{doc.last_working_date}}</td></tr></tbody></table><p>Could you please confirm the following:</p><p><br></p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Has&nbsp;{{doc.name_of_employee}} completed the handover of all responsibilities and tasks?</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Have all necessary documents, files, and equipment been handed over properly?</li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Is there any pending work or issues that need to be addressed?</li></ol><p><br></p><p>Your prompt confirmation on the above points will enable us to finalize the clearance process without any delays. If there are any concerns or incomplete tasks, please provide details so we can take the necessary steps to resolve them.</p><p><br></p><p>Regards,</p><p>HR Team</p><p><br></p></div>",
+  "response_html": null,
+  "subject": "Verification of Handover Completion for Full and Final Settlement - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-15 11:43:46.821207",
+  "name": "Send Mail to Finance and Admin Department",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear Accounts Team,</p><p><br></p><p>As part of the full and final settlement process for our departing employee {{doc.name_of_employee}}, who has resigned from his/her position we require to ensure a smooth and timely clearance, Kindly verify and provide details on any pending dues or financial obligations that need to be settled?</p><p><br></p><p>Below are the details of the employee in question:</p><table class=\"table table-bordered\"><tbody><tr><td data-row=\"insert-column-right\">Employee Name</td><td data-row=\"insert-column-right\">{{doc.name_of_employee}}</td></tr><tr><td data-row=\"row-8ufb\">Employee ID</td><td data-row=\"row-8ufb\">{{doc.employee_code}}</td></tr><tr><td data-row=\"row-dxkp\">Department</td><td data-row=\"row-dxkp\">{{doc.department}}</td></tr><tr><td data-row=\"row-uy04\">Last Working Day</td><td data-row=\"row-uy04\">{{doc.last_working_date}}</td></tr></tbody></table><p>Please review and confirm the following:</p><p><br></p><p> &nbsp; &nbsp;1. Any outstanding salary or wage payments.</p><p> &nbsp; &nbsp;2. Unsettled advances or loans, if any.</p><p> &nbsp; &nbsp;3. Reimbursement claims that are pending.</p><p> &nbsp; &nbsp;4. Any other financial dues or deductions applicable.</p><p><br></p><p>Once the above details are verified and any necessary payments are processed, please provide a final statement of account for our records. If there are any documents or additional information required from my side, do let us know, and we will provide them promptly.</p><p><br></p><p>Your prompt assistance in this matter is highly appreciated to facilitate a smooth and efficient full and final settlement process.</p><p><br></p><p>Thanks &amp; Regards,</p><p>HR Department</p><p><br></p><p><br></p><p><br></p></div>",
+  "response_html": null,
+  "subject": "Request for Dues Clearance for Full and Final Settlement - {{doc.name_of_employee}} - {{doc.employee_code}}",
+  "use_html": 0
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2024-09-13 10:01:17.891075",
+  "name": "Send Mail to Employee After No due Clearance Form",
+  "response": "<div class=\"ql-editor read-mode\"><p>Dear {{doc.name_of_employee}} - {{doc.employee_code}},</p><p><br></p><p>Your No – Due Clearance has been Successfully Completed by all departments. We will Send you your Relieving Letter, Experience Letter Once the Full and Final Statement is created successfully.</p><p><br></p><p>Thanks &amp; Regards, </p><p>HR Department</p></div>",
+  "response_html": null,
+  "subject": "No Due Clearance Successfully Completed – {{doc.name_of_employee}} - {{doc.employee_code}} ",
+  "use_html": 0
+ }
+]
